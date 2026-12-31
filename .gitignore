@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+
+# ROMForge data, in case the data root is this folder
+/config.toml
+/profiles/
+/manifests/
+/workspaces/
+/output/
+/storage/
+/keys/
+/uploads/
+/releases/
+/snapshots/
+/logs/
+/state/
+/reports/
+/toolchain/
+
+# Never commit signing keys
+*.pk8
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
