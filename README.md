@@ -144,3 +144,7 @@ For rclone, first run `rclone config create gdrive drive scope=drive.file`. Chec
 - **The PC restarted during a build:** queue the build again. It continues from the existing output.
 
 Signing keys, build flags, disk setup, every command and more fixes are in the [full reference](docs/REFERENCE.md).
+
+## License
+
+[MIT](LICENSE)
